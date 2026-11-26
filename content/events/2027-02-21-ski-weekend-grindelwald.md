@@ -73,14 +73,6 @@ We'll be staying at [Chalet Teufi](https://www.chalet-teufi.ch), a self-catering
 {{< image asset="images/events/2027-02-21-ski-grindelwald/chalet-bedroom.jpg" alt="Bedroom" >}}
 {{< /image-grid >}}
 
-Good to know:
-
-- No Wi-Fi, but mobile reception is good
-- No dishwasher – we wash up together
-- No smoking anywhere in the house
-- House shoes are required inside
-- Check-out on Wednesday is at **12:00** and the house is booked right after us, so everyone helps with the final cleaning in the morning. If you want to ski on Wednesday, plan for the afternoon.
-
 ## Getting to the slopes
 
 A ski bus runs between Oberäll and Grindelwald twice in the morning and twice in the evening, and it's **free with your ski pass**. It takes you to the Firstbahn and Grindelwald Grund stations. Otherwise it's about a 30-minute walk to the village. 🚌
