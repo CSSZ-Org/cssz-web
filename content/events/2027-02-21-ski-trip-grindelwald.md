@@ -1,5 +1,7 @@
 ---
-title: "Ski Weekend in Grindelwald 🎿⛰️"
+title: "Ski Trip to Grindelwald 🎿⛰️"
+aliases:
+  - /events/2027-02-21-ski-weekend-grindelwald/index.html
 description: |
   3 nights in a chalet in Grindelwald with 2 days of skiing included!
 image: images/events/2027-02-21-ski-grindelwald/eiger-winter-cover.jpg
