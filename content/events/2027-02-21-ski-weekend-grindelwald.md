@@ -53,6 +53,10 @@ The **trip back is up to you**: since we'll leave at different times on Wednesda
 
 It's cheaper if you have a **Half Fare Travelcard** (or are under 25): **CHF 260**, or a **GA**: **CHF 225**. Please tell us in the registration form.
 
+**Payment:** by bank transfer – you'll get the instructions by email after registering. The payment must arrive **within 5 days**, otherwise your registration will be cancelled.
+
+**Refunds:** because of the organisational effort, we can't guarantee a refund if you cancel. You can find a substitute yourself or let us know – we're nice people and will do our best to make it work. 🙂
+
 **Not included:** lunches on the slopes, ski/snowboard rental, skiing on Wednesday (afternoon pass CHF 65, buy it yourself) and your trip home.
 
 ## Food
