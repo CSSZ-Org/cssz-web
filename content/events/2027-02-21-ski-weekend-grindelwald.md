@@ -6,6 +6,7 @@ image: images/events/2027-02-21-ski-grindelwald/eiger-winter-cover.jpg
 date: 2027-02-21T12:45:00
 pubdate: 2026-11-26
 draft: false
+pinned: true
 semesters: 2026-autumn
 
 event_details:

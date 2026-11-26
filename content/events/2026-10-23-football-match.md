@@ -5,7 +5,7 @@ description: |
 image: images/events/2026-10-23-football-match/zuerich-vs-st.gallen.png
 date: 2026-10-22T17:00:00
 pubdate: 2026-10-16
-pinned: true
+pinned: false
 semesters: 2026-autumn
 
 event_details:
