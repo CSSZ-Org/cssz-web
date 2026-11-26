@@ -1,66 +1,101 @@
 ---
 title: "Ski Weekend in Grindelwald 🎿⛰️"
 description: |
-  Join us for an epic 3-day ski weekend in beautiful Grindelwald!
-image: images/events/2027-02-21-ski-grindelwald/grindelwald.jpg
-date: 2027-02-21T09:00:00
-pubdate: 2027-01-15
-draft: true
+  3 nights in a chalet in Grindelwald with 2 days of skiing included!
+image: images/events/2027-02-21-ski-grindelwald/eiger-winter-cover.jpg
+date: 2027-02-21T12:45:00
+pubdate: 2026-11-26
+draft: false
 semesters: 2026-autumn
 
 event_details:
-  date_start: 2027-02-21T09:00:00
-  date_end: 2027-02-24T18:00:00
+  date_start: 2027-02-21T12:45:00
+  date_end: 2027-02-24T12:00:00
   location:
     text: Grindelwald - Chalet Teufi
-    link: https://www.gruppenhaus.ch/en/house/holiday_house/chalet_teufi/748
+    link: https://www.chalet-teufi.ch
   coordinator:
     - radim.urban
+    - ondrej.kyjonka
   registration:
-    link: https://forms.gle/TODO
-    text: Registration form (coming soon)
+    text: Opens Mon 30 Nov at 17:00
 ---
 
-Join us for an unforgettable 3-day ski weekend in stunning Grindelwald! 🏔️ We'll be staying at Chalet Teufi, a cozy mountain accommodation perfect for our group adventure.
+Join us for 3 nights in Grindelwald with 2 full days of skiing under the Eiger! 🏔️ We'll stay together at Chalet Teufi and cook breakfast and dinner together.
 
 ## Dates
 
-**Friday, February 21 - Monday, February 24, 2027**
+**Sunday, February 21 – Wednesday, February 24, 2027** (3 nights)
 
-3 nights, with plenty of time to explore Grindelwald's amazing ski slopes!
+- **Sun 21.2.** – we travel there together in the afternoon
+- **Mon 22.2. & Tue 23.2.** – ski days (included)
+- **Wed 24.2.** – check-out by 12:00, then ski on your own if you like (not included) and travel home whenever you want
+
+The detailed program for each day will be released later.
+
+## Getting there
+
+We travel **together** on Sunday – we buy a group ticket for everyone. This is [our connection](https://www.sbb.ch/en?stops=Z%C3%BCrich+HB_I8503000~Grindelwald,+Ober%C3%A4ll_I8576523&day=2027-02-21&time=13_00&moment=dep&trip=0_0):
+
+- **12:45** – meet at Zürich HB
+- **13:02** – direct train from Zürich HB (platform 31) to Interlaken Ost, arrives 14:59
+- **15:04** – train from Interlaken Ost to Grindelwald, arrives 15:40
+- **15:55** – bus 126 from Grindelwald station to *Grindelwald, Oberäll*, arrives **16:06**
+
+The chalet is a 1-minute walk from the bus stop.
+
+The **trip back is up to you**: since we'll leave at different times on Wednesday, buy your own ticket home. Grindelwald → Zürich HB costs CHF 44.20 with a Half Fare Travelcard (Supersaver tickets are often cheaper).
+
+## Price
+
+**CHF 290** per person – including accommodation, food, the 2-day ski pass and the train there.
+
+It's cheaper if you have a **Half Fare Travelcard** (or are under 25): **CHF 260**, or a **GA**: **CHF 225**. Please tell us in the registration form.
+
+**Not included:** lunches on the slopes, ski/snowboard rental, skiing on Wednesday (afternoon pass CHF 65, buy it yourself) and your trip home.
+
+## Food
+
+**Breakfast (Mon, Tue, Wed) and dinner (Sun, Mon, Tue) are provided** – we'll cook them together at the chalet. Unfortunately, we **can't accommodate vegan or vegetarian diets**.
 
 ## Accommodation
 
-We'll be staying at [Chalet Teufi](https://www.gruppenhaus.ch/en/house/holiday_house/chalet_teufi/748), a charming mountain chalet in Grindelwald.
+We'll be staying at [Chalet Teufi](https://www.chalet-teufi.ch), a self-catering group house in Grindelwald (1198 m) with 23 beds, a big kitchen and a living room.
 
-**Capacity:** 23 people  
-**Cost:** TBD
+{{< image-grid >}}
+{{< image asset="images/events/2027-02-21-ski-grindelwald/chalet-outside.jpg" alt="Chalet Teufi in winter" >}}
+{{< image asset="images/events/2027-02-21-ski-grindelwald/chalet-dining-room.jpg" alt="Dining room" >}}
+{{< image asset="images/events/2027-02-21-ski-grindelwald/chalet-bedroom.jpg" alt="Bedroom" >}}
+{{< /image-grid >}}
 
-## Getting to the Slopes
+Good to know:
 
-The ski slopes are a short bus ride away from the accommodation - there's a bus stop nearby for easy access to the lifts. 🚌
+- No Wi-Fi, but mobile reception is good
+- No dishwasher – we wash up together
+- No smoking anywhere in the house
+- House shoes are required inside
+- Check-out on Wednesday is at **12:00** and the house is booked right after us, so everyone helps with the final cleaning in the morning. If you want to ski on Wednesday, plan for the afternoon.
 
-## Costs (Estimated)
+## Getting to the slopes
 
-- **Accommodation:** ~CHF 50 per person (for 3 nights)
-- **Train:** Zurich to Grindelwald return (~CHF 80 with Half-Fare Card)
-- **Ski pass:** 3-day pass (~CHF 200)
-- **Food:** Self-catered at the chalet + meals on the mountain
+A ski bus runs between Oberäll and Grindelwald twice in the morning and twice in the evening, and it's **free with your ski pass**. It takes you to the Firstbahn and Grindelwald Grund stations. Otherwise it's about a 30-minute walk to the village. 🚌
 
-## What to Bring
+## What to bring
 
-- ✅ Your own bedding/sleeping bag and pillowcase
-- ✅ Towels
-- ✅ Ski/snowboard equipment (or rent on site)
-- ✅ Food for shared meals at the chalet
-- ✅ Warm clothes and good vibes! 🎉
+We'll send everything you need to bring to participants after registration.
 
 ## Registration
 
-Registration link coming soon! Limited to 25 participants - first come, first served.
-
-More details about the exact meeting point, departure time, and group coordination will be shared with registered participants.
+Registration opens on **Monday, 30 November 2026 at 17:00**. Limited to **23 participants** – first come, first served.
 
 ## About Grindelwald
 
-Grindelwald is one of Switzerland's most iconic ski destinations, located in the heart of the Bernese Alps with breathtaking views of the Eiger, Mönch, and Jungfrau. The ski area offers over 160 km of slopes suitable for all levels! 🏔️❄️
+Grindelwald is one of Switzerland's most iconic ski destinations, in the heart of the Bernese Alps with breathtaking views of the Eiger, Mönch and Jungfrau. The ski pass covers the whole Jungfrau Ski Region – 211 km of slopes in Grindelwald, Wengen and Mürren! 🏔️❄️
+
+{{< image-grid >}}
+{{< image asset="images/events/2027-02-21-ski-grindelwald/skiing-first.jpg" alt="Skiing at Grindelwald First" >}}
+{{< image asset="images/events/2027-02-21-ski-grindelwald/gondolas-first.jpg" alt="Gondolas to Grindelwald First" >}}
+{{< image asset="images/events/2027-02-21-ski-grindelwald/wetterhorn-winter.jpg" alt="Wetterhorn above Grindelwald in winter" >}}
+{{< /image-grid >}}
+
+<small>Photos: [Snow in Grindelwald](https://commons.wikimedia.org/wiki/File:Snow_in_Grindelwald.jpg) and [Wetterhorn Winter](https://commons.wikimedia.org/wiki/File:Wetterhorn_Winter.jpg) by Robert Campbell ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)); [Skiing at Grindelwald First](https://commons.wikimedia.org/wiki/File:Skiing_at_Grindelwald_First.jpg) and [Gondolas – Grindelwald-First ropeway](https://commons.wikimedia.org/wiki/File:Gondolas_-_Grindelwald-First_ropeway.jpg) by Paradise Chronicle ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); chalet photos: Chalet Teufi.</small>

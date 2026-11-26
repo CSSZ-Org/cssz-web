@@ -280,7 +280,7 @@ body.horizontal-layout {
       width: $toc-width;
       max-width: $toc-width;
       margin-left: $toc-gap;
-      top: 180px;
+      top: 100px;
 
       @media (max-width: $toc-breakpoint - 1px) {
         display: none;
@@ -535,6 +535,96 @@ body.horizontal-layout {
       padding: 12px 15px;
       border-radius: 0;
     }
+  }
+}
+
+// Compact header on scroll (desktop only, toggled by header-menu.js):
+// only a smaller, centred logo stays on the white bar.
+// The header is fixed and body gets a spacer, so the content never jumps.
+@media (min-width: 769px) {
+  html {
+    scroll-padding-top: 80px;
+  }
+
+  body.horizontal-layout {
+    padding-top: var(--header-height, 0px);
+  }
+
+  .horizontal-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .site-header {
+    .header-top {
+      transition: padding 0.35s ease;
+    }
+
+    .site-logo {
+      transition: height 0.35s ease;
+    }
+
+    .main-navigation {
+      max-height: 160px;
+      transition: max-height 0.35s ease, padding 0.35s ease, opacity 0.25s ease,
+        visibility 0.25s, border-color 0.35s ease;
+    }
+  }
+
+  .horizontal-header.is-compact {
+    .header-top {
+      padding: 10px 0;
+    }
+
+    .site-logo {
+      height: 32px;
+    }
+
+    .main-navigation {
+      max-height: 0;
+      padding-top: 0;
+      padding-bottom: 0;
+      overflow: hidden;
+      opacity: 0;
+      visibility: hidden;
+      border-top-color: transparent;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header .header-top,
+  .site-header .site-logo,
+  .site-header .main-navigation {
+    transition: none !important;
+  }
+}
+
+// Photos side by side in an article ({{< image-grid >}} shortcode)
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 1.5em 0;
+
+  picture {
+    display: block !important; // the image shortcode sets display: inline
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  picture img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

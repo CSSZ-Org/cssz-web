@@ -130,6 +130,9 @@ all:
     role: Board Member
     about: Martin studies BSc in Mechanical Engineering at ETH Zurich, after a Bachelor of Arts in Musik at the Hochschule für Musik Basel FHNW. In his free time he likes to play the guitar and learn new languages. 
     image: images/members/martin-jirout.png
+  - id: ondrej.kyjonka
+    name: Ondřej Kyjonka
+    email: "" # no contact info shown
 
 board:
   - martin.jirout
