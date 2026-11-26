@@ -85,6 +85,18 @@ Good to know:
 
 A ski bus runs between Oberäll and Grindelwald twice in the morning and twice in the evening, and it's **free with your ski pass**. It takes you to the Firstbahn and Grindelwald Grund stations. Otherwise it's about a 30-minute walk to the village. 🚌
 
+## Ski areas
+
+The ski pass covers the whole **Jungfrau Ski Region** – 211 km of slopes in 3 ski areas:
+
+- **Grindelwald-First** – right above Grindelwald, with a snowpark; up with the Firstbahn gondola from the village
+- **Kleine Scheidegg–Männlichen** – the big area right under the Eiger, Mönch and Jungfrau; up with the Eiger Express or the Männlichen gondola from Grindelwald Terminal
+- **Mürren–Schilthorn** – on the other side, above the Lauterbrunnen valley (further away from us)
+
+{{< image asset="images/events/2027-02-21-ski-grindelwald/jungfrau-ski-region-map.jpg" alt="Piste map of the Jungfrau Ski Region" >}}
+
+{{< button link="https://cdn.jungfrau.ch/Prospekte_und_Broschueren/JSR-Pocket-Guide-25-26.pdf" label="Full-size map (PDF)" class="btn btn-secondary" >}}
+
 ## What to bring
 
 We'll send everything you need to bring to participants after registration.
@@ -95,7 +107,7 @@ Registration opens on **Monday, 30 November 2026 at 17:00**. Limited to **23 par
 
 ## About Grindelwald
 
-Grindelwald is one of Switzerland's most iconic ski destinations, in the heart of the Bernese Alps with breathtaking views of the Eiger, Mönch and Jungfrau. The ski pass covers the whole Jungfrau Ski Region – 211 km of slopes in Grindelwald, Wengen and Mürren! 🏔️❄️
+Grindelwald is one of Switzerland's most iconic ski destinations, in the heart of the Bernese Alps with breathtaking views of the Eiger, Mönch and Jungfrau. 🏔️❄️
 
 {{< image-grid >}}
 {{< image asset="images/events/2027-02-21-ski-grindelwald/skiing-first.jpg" alt="Skiing at Grindelwald First" >}}
@@ -103,4 +115,4 @@ Grindelwald is one of Switzerland's most iconic ski destinations, in the heart o
 {{< image asset="images/events/2027-02-21-ski-grindelwald/wetterhorn-winter.jpg" alt="Wetterhorn above Grindelwald in winter" >}}
 {{< /image-grid >}}
 
-<small>Photos: [Snow in Grindelwald](https://commons.wikimedia.org/wiki/File:Snow_in_Grindelwald.jpg) and [Wetterhorn Winter](https://commons.wikimedia.org/wiki/File:Wetterhorn_Winter.jpg) by Robert Campbell ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)); [Skiing at Grindelwald First](https://commons.wikimedia.org/wiki/File:Skiing_at_Grindelwald_First.jpg) and [Gondolas – Grindelwald-First ropeway](https://commons.wikimedia.org/wiki/File:Gondolas_-_Grindelwald-First_ropeway.jpg) by Paradise Chronicle ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); chalet photos: Chalet Teufi.</small>
+<small>Photos: [Snow in Grindelwald](https://commons.wikimedia.org/wiki/File:Snow_in_Grindelwald.jpg) and [Wetterhorn Winter](https://commons.wikimedia.org/wiki/File:Wetterhorn_Winter.jpg) by Robert Campbell ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)); [Skiing at Grindelwald First](https://commons.wikimedia.org/wiki/File:Skiing_at_Grindelwald_First.jpg) and [Gondolas – Grindelwald-First ropeway](https://commons.wikimedia.org/wiki/File:Gondolas_-_Grindelwald-First_ropeway.jpg) by Paradise Chronicle ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)); chalet photos: Chalet Teufi; piste map: Jungfrau Ski Region.</small>
