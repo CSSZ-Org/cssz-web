@@ -602,6 +602,45 @@ body.horizontal-layout {
   }
 }
 
+// Coordinators with small round photos on event pages (helper/person-inline-avatars)
+.person-avatars {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  vertical-align: top;
+}
+
+.person-avatar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.person-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin: -6px 0; // keep the line as tall as plain text, so names line up with the label
+  box-shadow: 0 0 0 1px var(--card-separator-color);
+}
+
+.person-avatar--placeholder {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--card-separator-color);
+  color: var(--card-text-color-tertiary);
+
+  svg {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+  }
+}
+
 // Photos side by side in an article ({{< image-grid >}} shortcode)
 .image-grid {
   display: grid;

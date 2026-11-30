@@ -1,0 +1,25 @@
+{{/*
+  Coordinators on event pages: a small round photo (or a grey placeholder if the
+  person has no image in data/people.yaml), then the usual name and contact details.
+  {{ partial "helper/person-inline-avatars" (dict "Context" . "person" $persons) }}
+*/}}
+{{- with .person -}}
+<span class="person-avatars">
+    {{- range $person := . -}}
+    <span class="person-avatar-item">
+        {{- $img := false -}}
+        {{- with $person.image -}}
+            {{- with resources.Get . -}}
+                {{- $img = .Fill "64x64 Center webp q85" -}}
+            {{- end -}}
+        {{- end -}}
+        {{- if $img -}}
+            <img class="person-avatar" src="{{ $img.RelPermalink }}" width="32" height="32" alt="" loading="lazy">
+        {{- else -}}
+            <span class="person-avatar person-avatar--placeholder" aria-hidden="true">{{ partial "helper/fontawesome" "solid/user" }}</span>
+        {{- end -}}
+        <span>{{- partial "helper/person-inline" (dict "Context" $.Context "person" $person) -}}</span>
+    </span>
+    {{- end -}}
+</span>
+{{- end -}}
