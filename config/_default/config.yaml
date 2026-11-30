@@ -36,6 +36,14 @@ outputFormats:
     noUgly: true
   Calendar:
     noUgly: false
+  # Same events calendar again at /events.ics (rendered from the home page).
+  # Hugo >= 0.123 writes the section calendar to /events/index.ics only, but
+  # people subscribed to webcal://cssz.ch/events.ics before the upgrade.
+  EventsCalendar:
+    mediaType: text/calendar
+    baseName: events
+    isPlainText: true
+    notAlternative: true
 
 frontmatter:
   date:
@@ -54,6 +62,10 @@ taxonomies:
   semester: semesters
 
 outputs:
+  home:
+    - HTML
+    - RSS
+    - EventsCalendar
   page:
     - HTML
     - Calendar

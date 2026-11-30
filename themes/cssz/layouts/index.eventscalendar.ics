@@ -1,0 +1,1 @@
+{{- partial "event/calendar-feed.ics" (site.GetPage "/events") -}}

@@ -1,0 +1,9 @@
+{{/* Full events calendar for the events section page given as context.
+     Used by events/list.ics (/events/index.ics) and index.eventscalendar.ics (/events.ics). */}}
+{{- partial "event/components/header.ics" . -}}
+{{- $events := where (where .Pages "Kind" "page") "Section" "events" -}}
+{{- $filtered := where (where $events "Params.hidden" "!=" true) "Params.hidden_in_calendar" "!=" true -}}
+{{- range $filtered -}}
+  {{- partialCached "event/components/event.ics" . .RelPermalink -}}
+{{- end -}}
+{{- partial "event/components/footer.ics" . -}}
