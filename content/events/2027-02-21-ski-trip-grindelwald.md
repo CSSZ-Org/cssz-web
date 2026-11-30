@@ -23,6 +23,11 @@ event_details:
   registration:
     link: https://forms.gle/EZGWdaTj2m2hy4Dc7
     text: Registration form
+  notes:
+    - alert_type: success
+      icon: solid/circle-check
+      text: |
+        **Registration is now open!** It will close as soon as all 23 spots are filled.
 ---
 
 Join us for 3 nights in Grindelwald with 2 full days of skiing under the Eiger! 🏔️ We'll stay together at Chalet Teufi and cook breakfast and dinner together.
@@ -98,7 +103,7 @@ We'll send everything you need to bring to participants after registration.
 
 ## Registration
 
-Registration opens on **Monday, 30 November at 17:00** via the [registration form](https://forms.gle/EZGWdaTj2m2hy4Dc7). Limited to **23 participants** – first come, first served.
+Registration is open – sign up via the [registration form](https://forms.gle/EZGWdaTj2m2hy4Dc7). Limited to **23 participants** – first come, first served. Registration closes as soon as all spots are filled.
 
 ## About Grindelwald
 
