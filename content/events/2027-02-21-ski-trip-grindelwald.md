@@ -21,7 +21,8 @@ event_details:
     - radim.urban
     - ondrej.kyjonka
   registration:
-    text: Opens Mon 30 Nov at 17:00
+    link: https://forms.gle/EZGWdaTj2m2hy4Dc7
+    text: Registration form
 ---
 
 Join us for 3 nights in Grindelwald with 2 full days of skiing under the Eiger! 🏔️ We'll stay together at Chalet Teufi and cook breakfast and dinner together.
@@ -55,7 +56,7 @@ The **trip back is up to you**: since we'll leave at different times on Wednesda
 
 It's cheaper if you have a **Half Fare Travelcard** (or are under 25): **CHF 260**, or a **GA**: **CHF 225**. Please tell us in the registration form.
 
-**Payment:** by bank transfer – you'll get the instructions by email after registering. The payment must arrive **within 5 days**, otherwise your registration will be cancelled.
+**Payment:** by bank transfer – the payment details are in the registration form. The payment must arrive **within 5 days**, otherwise your registration will be cancelled.
 
 **Refunds:** because of the organisational effort, we can't guarantee a refund if you cancel. You can find a substitute yourself or let us know – we're nice people and will do our best to make it work. 🙂
 
@@ -97,7 +98,7 @@ We'll send everything you need to bring to participants after registration.
 
 ## Registration
 
-Registration opens on **Monday, 30 November 2026 at 17:00**. Limited to **23 participants** – first come, first served.
+Registration opens on **Monday, 30 November at 17:00** via the [registration form](https://forms.gle/EZGWdaTj2m2hy4Dc7). Limited to **23 participants** – first come, first served.
 
 ## About Grindelwald
 
