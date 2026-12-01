@@ -73,7 +73,7 @@ It's cheaper if you have a **Half Fare Travelcard** (or are under 25): **CHF 260
 
 ## Food
 
-**Breakfast (Mon, Tue, Wed) and dinner (Sun, Mon, Tue) are provided** – we'll cook them together at the chalet. Unfortunately, we **can't accommodate vegan or vegetarian diets**.
+**Breakfast (Mon, Tue, Wed) and dinner (Sun, Mon, Tue) are provided** – we'll cook them together at the chalet. We **can't guarantee vegan or vegetarian meals**, but we'll do our best if you mention your dietary preferences in the registration form.
 
 ## Accommodation
 
