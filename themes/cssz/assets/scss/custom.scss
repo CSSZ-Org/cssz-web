@@ -602,6 +602,22 @@ body.horizontal-layout {
   }
 }
 
+// Optional progress bar inside an event note (event_details.notes[].progress)
+.note-progress {
+  margin-top: 10px;
+
+  .progress {
+    height: 10px;
+    background-color: rgba(0, 0, 0, 0.08);
+  }
+
+  .note-progress-label {
+    margin-top: 4px;
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+}
+
 // Coordinators with small round photos on event pages (helper/person-inline-avatars)
 .person-avatars {
   display: inline-flex;

@@ -62,9 +62,23 @@
         </dd>
         {{ end }}
         {{ range .notes }}
-        <div class="alert d-flex align-items-center alert-{{ default "info" .alert_type }}" role="alert">
+        {{- $alertType := default "info" .alert_type }}
+        <div class="alert d-flex align-items-center alert-{{ $alertType }}" role="alert">
             {{ partial "helper/fontawesome" (dict "icon" (default "solid/info" .icon) "class" "me-4") }}
-            <div>{{ .text | $.Page.RenderString (dict "display" "block") }}</div>
+            <div class="flex-grow-1">
+                {{ .text | $.Page.RenderString (dict "display" "block") }}
+                {{- /* Optional progress bar, e.g. progress: {value: 14, max: 23, label: spots filled} */ -}}
+                {{ with .progress }}
+                {{- $max := default 1 .max -}}
+                {{- $pct := math.Min 100 (math.Round (mul 100 (div (float .value) $max))) -}}
+                <div class="note-progress">
+                    <div class="progress" role="progressbar" aria-label="{{ .label }}" aria-valuenow="{{ .value }}" aria-valuemin="0" aria-valuemax="{{ $max }}">
+                        <div class="progress-bar bg-{{ $alertType }}" style="width: {{ $pct }}%"></div>
+                    </div>
+                    <div class="note-progress-label">{{ .value }} / {{ $max }}{{ with .label }} {{ . }}{{ end }}</div>
+                </div>
+                {{ end }}
+            </div>
         </div>
         {{ end }}
     </dl>

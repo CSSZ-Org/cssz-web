@@ -28,6 +28,10 @@ event_details:
       icon: solid/circle-check
       text: |
         **Registration is now open!** It will close as soon as all 23 spots are filled.
+      progress:
+        value: 14
+        max: 23
+        label: spots filled
 ---
 
 Join us for 3 nights in Grindelwald with 2 full days of skiing under the Eiger! 🏔️ We'll stay together at Chalet Teufi and cook breakfast and dinner together.
