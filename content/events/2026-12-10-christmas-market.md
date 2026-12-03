@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: "CSSZ Christmas Market Get Together 🎄"
 description: |
   Join CSSZ for a festive get together at the Christmas market near the Zurich Opera House! Meet at 19:00; the exact meeting point will be shared in the Messenger group chat.
