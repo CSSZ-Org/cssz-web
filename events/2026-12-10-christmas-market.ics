@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Czech and Slovak Students in Zurich//Events//EN
+URL:webcal://cssz.ch/events/2026-12-10-christmas-market.ics
+NAME:CSSZ Events
+X-WR-CALNAME:CSSZ Events
+X-WR-CALDESC:
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT6H
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+
+BEGIN:VEVENT
+ORGANIZER;CN="CSSZ":mailto:info@cssz.ch
+SUMMARY:CSSZ Christmas Market Get Together 🎄
+DESCRIPTION:<strong>Event details:</strong> https://cssz.ch/events/2026-12-10-christmas-market/\n<strong>Location:</strong> Near the Zurich Opera House Exact meeting point to be shared in the Messenger group chat.\n<strong>Coordinator:</strong> Adam Bahelka (<a class="link" href="mailto:adam.bahelka@cssz.ch" target="_blank" rel="noopener">adam.bahelka@cssz.ch</a>, <a class="link" href="tel:&#43;421918323324">+421 918 323 324</a>)\n\n<p>Come along to the Christmas market with CSSZ for a festive evening and a catch up with the Czech and Slovak community in Zurich! 🎄</p> <p>We&rsquo;ll meet <strong>near the Zurich Opera House on Thursday, 10 December 2026 at 19:00 (7 pm)</strong>.</p> <p>The <strong>exact meeting point will be shared in the Messenger group chat</strong>, so please check the chat before heading over.</p> <p>We look forward to seeing you there!</p> <p><small>Photo: <a class="link" href="https://commons.wikimedia.org/wiki/File:Weihnachtsmarkt_Z%C3%BCrich_2019b.jpeg" target="_blank" rel="noopener">Christmas market at Sechseläutenplatz, Zurich (2019)</a> by Adrian Michael (Parpan05), <a class="link" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Resized and cropped for display.</small></p>
+UID:20261210T190000-2026-12-10-christmas-market@cssz.ch
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTAMP:20261210T190000
+DTSTART:20261210T190000
+LOCATION:Near the Zurich Opera House
+URL:https://cssz.ch/events/2026-12-10-christmas-market/
+END:VEVENT
+
+END:VCALENDAR
+
