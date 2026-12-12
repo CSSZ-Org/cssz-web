@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Czech and Slovak Students in Zurich//Events//EN
+URL:webcal://cssz.ch/events/2026-12-17-christmas-party.ics
+NAME:CSSZ Events
+X-WR-CALNAME:CSSZ Events
+X-WR-CALDESC:
+X-WR-TIMEZONE:Europe/Zurich
+X-PUBLISHED-TTL:PT6H
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Zurich
+X-LIC-LOCATION:Europe/Zurich
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+
+BEGIN:VEVENT
+ORGANIZER;CN="CSSZ":mailto:info@cssz.ch
+SUMMARY:CSSZ Christmas Party 🎄🍺
+DESCRIPTION:<strong>Event details:</strong> https://cssz.ch/events/2026-12-17-christmas-party/\n<strong>Location:</strong> <a href="https://maps.app.goo.gl/TODO" target="_blank" rel="noopener">Villa Fluntern, Zurich</a>\n<strong>Coordinator:</strong> Timon Fopp (<a class="link" href="mailto:timon.fopp@cssz.ch" target="_blank" rel="noopener">timon.fopp@cssz.ch</a>, <a class="link" href="tel:&#43;41783309888">+41783309888</a>)\n<strong>Registration:</strong> <a href="https://docs.google.com/forms/d/e/1FAIpQLSdP4QFMqaDhpi7i_wZKWcb5eSmNXHu4Gl1ySYYRxnBB4jWgHQ/viewform?usp=publish-editor" target="_blank" rel="noopener">Guest list</a>\n\n<p>It&rsquo;s that time of year! 🎄 Join us for the <strong>CSSZ Christmas Party</strong> at <strong>Villa Fluntern</strong>, an evening of Czech beer, good food and festive vibes with a view over Zurich, before we head out to party into the night. 🎉</p> <h2 id="date--time">Date &amp; Time</h2> <p><strong>Thursday, December 17, 2026 at 18:00</strong></p> <h2 id="location">Location</h2> <p><strong>Villa Fluntern</strong>, Zurich, a villa overlooking Zurich&rsquo;s city centre. 🌃</p> <h2 id="what-to-expect">What to Expect</h2> <ul> <li>🆓 <strong>Free entry</strong>, and <strong>drinks are included</strong>!</li> <li>🍺 <strong>Pilsner Urquell 12° on tap</strong>, imported straight from the Czech Republic!</li> <li>🍽️ <strong>Food</strong> to go with the beer</li> <li>🍷 <strong>Wine and other drinks</strong>: everything is taken care of</li> <li>🎄 Christmas atmosphere, a great view and great company</li> </ul> <h2 id="afterparty-">Afterparty 🪩</h2> <p>At <strong>23:00</strong> we head together to <strong>Nachtseminar at Plaza</strong> to keep the party going into the night!</p>
+UID:20261217T180000-2026-12-17-christmas-party@cssz.ch
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTAMP:20261217T180000
+DTSTART:20261217T180000
+DTEND:20261217T230000
+LOCATION;ALTREP="https://maps.app.goo.gl/TODO":Villa Fluntern, Zurich
+URL:https://cssz.ch/events/2026-12-17-christmas-party/
+END:VEVENT
+
+END:VCALENDAR
+
