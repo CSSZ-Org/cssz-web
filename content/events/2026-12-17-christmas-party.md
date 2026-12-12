@@ -54,6 +54,6 @@ At **23:00** we head together to **Nachtseminar at Plaza** to keep the party goi
 
 ⚠️ **Capacity is limited!** Signing up does not guarantee you a spot. The form works as a **guest list**.
 
-Please [register here](https://forms.gle/TODO), and we'll send you a **confirmation or a decline** depending on whether there's a spot for you. Thanks for your understanding! 🙏
+Please [register here](https://docs.google.com/forms/d/e/1FAIpQLSdP4QFMqaDhpi7i_wZKWcb5eSmNXHu4Gl1ySYYRxnBB4jWgHQ/viewform?usp=publish-editor), and we'll send you a **confirmation or a decline** depending on whether there's a spot for you. Thanks for your understanding! 🙏
 
 Merry Christmas and see you there! 🎄😊
