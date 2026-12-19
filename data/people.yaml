@@ -3,7 +3,7 @@ all:
     name: Radim Urban
     role: Team Member
     about: Radim studies MSc Computer Science at ETH. In his free time he likes to play tennis or guitar.
-    image: images/members/radim-urban.jpeg
+    image: images/members/radim-urban.jpg
   - id: juraj.micko
     name: Juraj Mičko
     role: Infrastructure support
