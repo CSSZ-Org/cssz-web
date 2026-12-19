@@ -29,7 +29,7 @@ event_details:
       text: |
         **Registration is now open!** It will close as soon as all 23 spots are filled.
       progress:
-        value: 14
+        value: 15
         max: 23
         label: spots filled
 ---
